@@ -1,5 +1,14 @@
 # @cryptoapis-io/mcp-market-data
 
+## 0.5.1
+
+### Patch Changes
+
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+  - @cryptoapis-io/mcp-shared@0.6.0
+
 ## 0.5.0
 
 ### Minor Changes
